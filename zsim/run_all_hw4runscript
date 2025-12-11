@@ -1,0 +1,60 @@
+#!/bin/sh
+
+set -eu
+
+if [ "$#" -ne 2 ]; then
+    echo ""
+    echo "Usage: ./run_all_hw4runscript <suite> <repl_policy>"
+    echo "    suite: SPEC or PARSEC"
+    echo "    repl_policy: LRU LFU SRRIP"
+    exit 1
+fi
+
+suite=$1
+repl=$2
+
+spec_benches="bzip2 gcc mcf hmmer sjeng libquantum xalancbmk milc cactusADM leslie3d namd soplex calculix lbm"
+parsec_benches="blackscholes bodytrack canneal dedup fluidanimate freqmine streamcluster swaptions x264"
+
+case "$suite" in
+    SPEC)
+        benches=$spec_benches
+        ;;
+    PARSEC)
+        benches=$parsec_benches
+        ;;
+    *)
+        echo "Unknown suite '$suite'. Please specify SPEC or PARSEC."
+        exit 1
+        ;;
+esac
+
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+hw4_script="${script_dir}/hw4runscript"
+config_root="${script_dir}/configs/hw4/${repl}"
+
+if [ ! -x "$hw4_script" ]; then
+    echo "Cannot find executable hw4runscript at $hw4_script"
+    exit 1
+fi
+
+if [ ! -d "$config_root" ]; then
+    echo "Missing configs for replacement policy '$repl' under $config_root"
+    exit 1
+fi
+
+for bench in $benches; do
+    if [ "$suite" = "SPEC" ]; then
+        cfg_file="${config_root}/${bench}.cfg"
+    else
+        cfg_file="${config_root}/${bench}_8c_simlarge.cfg"
+    fi
+
+    if [ ! -f "$cfg_file" ]; then
+        echo "Skipping $suite $bench: missing config $cfg_file"
+        continue
+    fi
+
+    echo "Launching $suite $bench with $repl..."
+    "$hw4_script" "$suite" "$bench" "$repl"
+done

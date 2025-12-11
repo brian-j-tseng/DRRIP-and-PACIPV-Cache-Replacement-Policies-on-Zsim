@@ -1,0 +1,163 @@
+import os
+import re
+import csv
+import argparse
+from collections import defaultdict
+
+# === 預設根目錄（可用 --base_dir 覆蓋） ===
+DEFAULT_BASE_DIR = r"D:\DATA\School\CEEN\CSCE 614\hw4"
+
+# === Regex：無 core 標籤的 per-core 三行格式 ===
+RE_SIMPLE = re.compile(r"^\s*(cycles|cCycles|instrs)\s*:\s*([0-9]+)\b", re.IGNORECASE)
+
+# === Regex：L3 區塊抬頭（含 l3: 或 l3-0bX: / l3[2]: 等）===
+RE_L3_HEADER = re.compile(r"^(\s*)l3[^\n]*:\s*(?:#.*)?$", re.IGNORECASE)
+
+# === Regex：任一層級的「區塊抬頭」（用來判斷縮排變化）===
+RE_ANY_HEADER = re.compile(r"^(\s*)[A-Za-z0-9_\-\[\]]+[^\n]*:\s*(?:#.*)?$")
+
+# === Regex：L3 區塊內的 misses ===
+RE_MISS_LINE = re.compile(r"^\s*(mGETS|mGETXIM|mGETXSM)\s*:\s*([0-9]+)\b", re.IGNORECASE)
+
+
+def parse_zsim_file(path):
+    """解析單一 zsim.out（無 core 標籤版本 + L3 區塊式統計）"""
+    with open(path, "r", errors="ignore", encoding="utf-8") as f:
+        lines = f.readlines()
+
+    # ---- 抓每個 core 的 cycles / cCycles / instrs ----
+    per_core = defaultdict(lambda: {"cycles": 0, "cCycles": 0, "instrs": 0})
+    cur = {"cycles": None, "cCycles": None, "instrs": None}
+    cid = 0
+
+    for ln in lines:
+        m = RE_SIMPLE.match(ln)
+        if not m:
+            continue
+        key = m.group(1)
+        val = int(m.group(2))
+        key = "cCycles" if key.lower() == "ccycles" else key
+        key = "instrs"  if key.lower() == "instrs"  else key
+        cur[key] = val
+
+        if cur["cycles"] is not None and cur["cCycles"] is not None and cur["instrs"] is not None:
+            per_core[cid]["cycles"]  += cur["cycles"]
+            per_core[cid]["cCycles"] += cur["cCycles"]
+            per_core[cid]["instrs"]  += cur["instrs"]
+            cid += 1
+            cur = {"cycles": None, "cCycles": None, "instrs": None}
+
+    # ---- 只統計 L3 區塊內的 miss counters（支援你貼的縮排格式）----
+    mGETS = mGETXIM = mGETXSM = 0
+    in_l3 = False
+    l3_indent = 0  # 進入 L3 區塊時的縮排層級（以空白數量衡量）
+
+    for ln in lines:
+        # 先看是否進入/離開 L3 區塊
+        h_l3 = RE_L3_HEADER.match(ln)
+        if h_l3:
+            in_l3 = True
+            l3_indent = len(h_l3.group(1))
+            # 進入新 L3 區塊後繼續下一行（當前行通常是「l3-0bX:」抬頭，本身不含數值）
+            continue
+
+        # 若遇到任一新區塊抬頭，判斷縮排是否「退回」到 L3 抬頭同級或更上層 → 離開 L3
+        h_any = RE_ANY_HEADER.match(ln)
+        if h_any and in_l3:
+            curr_indent = len(h_any.group(1))
+            # 如果縮排層級小於或等於 L3 抬頭的縮排，代表離開 L3 區塊
+            if curr_indent <= l3_indent and not RE_L3_HEADER.match(ln):
+                in_l3 = False
+
+        # 在 L3 區塊內才抓 mGETS / mGETXIM / mGETXSM
+        if in_l3:
+            m = RE_MISS_LINE.match(ln)
+            if m:
+                kind, val = m.group(1).upper(), int(m.group(2))
+                if kind == "MGETS":
+                    mGETS += val
+                elif kind == "MGETXIM":
+                    mGETXIM += val
+                elif kind == "MGETXSM":
+                    mGETXSM += val
+
+    cores = sorted(per_core.keys())
+    sum_cycles   = sum(per_core[c]["cycles"]  for c in cores)
+    sum_cCycles  = sum(per_core[c]["cCycles"] for c in cores)
+    total_cycles = sum_cycles + sum_cCycles
+    total_instrs = sum(per_core[c]["instrs"]  for c in cores)
+    total_misses = mGETS + mGETXIM + mGETXSM
+    ipc  = (total_instrs / total_cycles) if total_cycles else 0.0
+    mpki = (total_misses / total_instrs * 1000) if total_instrs else 0.0
+
+    return {
+        "cores_detected": len(cores),
+        "per_core": per_core,
+        "sum_cycles": sum_cycles,
+        "sum_cCycles": sum_cCycles,
+        "total_cycles": total_cycles,
+        "total_instructions": total_instrs,
+        "mGETS": mGETS,
+        "mGETXIM": mGETXIM,
+        "mGETXSM": mGETXSM,
+        "total_misses": total_misses,
+        "IPC": ipc,
+        "L3_MPKI": mpki,
+    }
+
+
+def write_folder_summary(folder, items):
+    """在該 folder 輸出 summary 檔案"""
+    txt_path = os.path.join(folder, "zsim_summary.txt")
+    csv_path = os.path.join(folder, "zsim_summary.csv")
+
+    with open(txt_path, "w", encoding="utf-8") as f:
+        for fn, r in items:
+            kind = "multi-core" if r["cores_detected"] >= 2 else "single-core"
+            f.write(f"{fn} [{kind}]  cores={r['cores_detected']}\n")
+            for cid in sorted(r["per_core"].keys()):
+                pc = r["per_core"][cid]
+                f.write(f"  core[{cid}] cycles={pc['cycles']:,}  cCycles={pc['cCycles']:,}  instrs={pc['instrs']:,}\n")
+            f.write(f"Σ cycles = {r['sum_cycles']:,}\n")
+            f.write(f"Σ cCycles = {r['sum_cCycles']:,}\n")
+            f.write(f"total_cycles = {r['total_cycles']:,}\n")
+            f.write(f"total_instructions = {r['total_instructions']:,}\n")
+            f.write(f"L3 misses = {r['total_misses']:,} (mGETS={r['mGETS']:,}, mGETXIM={r['mGETXIM']:,}, mGETXSM={r['mGETXSM']:,})\n")
+            f.write(f"IPC = {r['IPC']:.6f}\n")
+            f.write(f"L3 MPKI = {r['L3_MPKI']:.6f}\n\n")
+
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["file","cores","total_cycles","total_instructions","IPC",
+                    "mGETS","mGETXIM","mGETXSM","total_misses","L3_MPKI"])
+        for fn, r in items:
+            w.writerow([fn, r["cores_detected"], r["total_cycles"], r["total_instructions"], r["IPC"],
+                        r["mGETS"], r["mGETXIM"], r["mGETXSM"], r["total_misses"], r["L3_MPKI"]])
+
+    print(f"✓ {folder}\n  ├─ {os.path.basename(txt_path)}\n  └─ {os.path.basename(csv_path)}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Summarize zsim.out (simple per-core; L3-block-only misses).")
+    parser.add_argument("--base_dir", type=str, default=DEFAULT_BASE_DIR, help="Root directory to scan")
+    args = parser.parse_args()
+    base_dir = args.base_dir
+
+    for root, _, files in os.walk(base_dir):
+        outs = [fn for fn in files if fn.lower() == "zsim.out" or fn.lower().endswith(".out")]
+        if not outs:
+            continue
+        items = []
+        for fn in sorted(outs):
+            fp = os.path.join(root, fn)
+            try:
+                r = parse_zsim_file(fp)
+                items.append((fn, r))
+            except Exception as e:
+                print(f"[WARN] parse failed: {fp} -> {e}")
+        if items:
+            write_folder_summary(root, items)
+
+
+if __name__ == "__main__":
+    main()

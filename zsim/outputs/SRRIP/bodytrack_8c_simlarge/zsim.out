@@ -1,0 +1,1204 @@
+# zsim stats
+===
+root: # Stats
+ contention: # Contention simulation stats
+  domain-0: # Domain stats
+   time: 646762152 # Weave simulation time
+ time: # Simulator time breakdown
+  init: 7071893591
+  bound: 361867216669
+  weave: 7064048484
+  ff: 0
+ trigger: 20000 # Reason for this stats dump
+ phase: 46434 # Simulated phases
+ westmere: # Core stats
+  westmere-0: # Core stats
+   cycles: 365780569 # Simulated unhalted cycles
+   cCycles: 362301 # Cycles due to contention stalls
+   instrs: 604520345 # Simulated instructions
+   uops: 682429150 # Retired micro-ops
+   bbls: 62094512 # Basic blocks
+   approxInstrs: 3305265 # Instrs with approx uop decoding
+   mispredBranches: 798651 # Mispredicted branches
+   condBranches: 52228147 # conditional branches
+  westmere-1: # Core stats
+   cycles: 366196692 # Simulated unhalted cycles
+   cCycles: 430387 # Cycles due to contention stalls
+   instrs: 609571760 # Simulated instructions
+   uops: 689001032 # Retired micro-ops
+   bbls: 62156731 # Basic blocks
+   approxInstrs: 3552928 # Instrs with approx uop decoding
+   mispredBranches: 741345 # Mispredicted branches
+   condBranches: 52433139 # conditional branches
+  westmere-2: # Core stats
+   cycles: 389319936 # Simulated unhalted cycles
+   cCycles: 378545 # Cycles due to contention stalls
+   instrs: 635440898 # Simulated instructions
+   uops: 718065113 # Retired micro-ops
+   bbls: 66116961 # Basic blocks
+   approxInstrs: 3305566 # Instrs with approx uop decoding
+   mispredBranches: 838502 # Mispredicted branches
+   condBranches: 54730154 # conditional branches
+  westmere-3: # Core stats
+   cycles: 410901503 # Simulated unhalted cycles
+   cCycles: 983864 # Cycles due to contention stalls
+   instrs: 688240452 # Simulated instructions
+   uops: 771798397 # Retired micro-ops
+   bbls: 68447802 # Basic blocks
+   approxInstrs: 3218158 # Instrs with approx uop decoding
+   mispredBranches: 835617 # Mispredicted branches
+   condBranches: 57262232 # conditional branches
+  westmere-4: # Core stats
+   cycles: 365176807 # Simulated unhalted cycles
+   cCycles: 272857 # Cycles due to contention stalls
+   instrs: 602968293 # Simulated instructions
+   uops: 679362513 # Retired micro-ops
+   bbls: 62209623 # Basic blocks
+   approxInstrs: 3007546 # Instrs with approx uop decoding
+   mispredBranches: 783818 # Mispredicted branches
+   condBranches: 52339769 # conditional branches
+  westmere-5: # Core stats
+   cycles: 387930538 # Simulated unhalted cycles
+   cCycles: 454731 # Cycles due to contention stalls
+   instrs: 641425601 # Simulated instructions
+   uops: 727759451 # Retired micro-ops
+   bbls: 65662056 # Basic blocks
+   approxInstrs: 4095593 # Instrs with approx uop decoding
+   mispredBranches: 805255 # Mispredicted branches
+   condBranches: 54754474 # conditional branches
+  westmere-6: # Core stats
+   cycles: 372877580 # Simulated unhalted cycles
+   cCycles: 354274 # Cycles due to contention stalls
+   instrs: 615154211 # Simulated instructions
+   uops: 694914058 # Retired micro-ops
+   bbls: 63327019 # Basic blocks
+   approxInstrs: 3391153 # Instrs with approx uop decoding
+   mispredBranches: 801579 # Mispredicted branches
+   condBranches: 53044172 # conditional branches
+  westmere-7: # Core stats
+   cycles: 365043736 # Simulated unhalted cycles
+   cCycles: 321445 # Cycles due to contention stalls
+   instrs: 602813320 # Simulated instructions
+   uops: 679188877 # Retired micro-ops
+   bbls: 62153524 # Basic blocks
+   approxInstrs: 2989955 # Instrs with approx uop decoding
+   mispredBranches: 777675 # Mispredicted branches
+   condBranches: 52298384 # conditional branches
+ l1i: # Cache stats
+  l1i-0: # Filter cache stats
+   fhGETS: 81843457 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2320566 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 756397 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7930180 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-1: # Filter cache stats
+   fhGETS: 81670889 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2300966 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 753445 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7847296 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-2: # Filter cache stats
+   fhGETS: 87213918 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2386531 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 761652 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7965354 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-3: # Filter cache stats
+   fhGETS: 91838544 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2374929 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 763032 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 8089686 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-4: # Filter cache stats
+   fhGETS: 82031548 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2321740 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 761606 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7930484 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-5: # Filter cache stats
+   fhGETS: 86229473 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2368590 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 755884 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7925920 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-6: # Filter cache stats
+   fhGETS: 83439294 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2328451 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 753082 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7887676 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1i-7: # Filter cache stats
+   fhGETS: 81939879 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 2324395 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 762365 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 7931306 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l1d: # Cache stats
+  l1d-0: # Filter cache stats
+   fhGETS: 103422035 # Filtered GETS hits
+   fhGETX: 31066214 # Filtered GETX hits
+   hGETS: 5542614 # GETS hits
+   hGETX: 1647490 # GETX hits
+   mGETS: 5847758 # GETS misses
+   mGETXIM: 261509 # GETX I->M misses
+   mGETXSM: 10080 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 16953 # Invalidates (from upper level)
+   INVX: 15811 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 72379690 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-1: # Filter cache stats
+   fhGETS: 104704183 # Filtered GETS hits
+   fhGETX: 31282928 # Filtered GETX hits
+   hGETS: 5451372 # GETS hits
+   hGETX: 1669921 # GETX hits
+   mGETS: 5880726 # GETS misses
+   mGETXIM: 292249 # GETX I->M misses
+   mGETXSM: 10121 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 20151 # Invalidates (from upper level)
+   INVX: 15665 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 75764761 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-2: # Filter cache stats
+   fhGETS: 109754376 # Filtered GETS hits
+   fhGETX: 33943238 # Filtered GETX hits
+   hGETS: 5922395 # GETS hits
+   hGETX: 1743591 # GETX hits
+   mGETS: 5897540 # GETS misses
+   mGETXIM: 284739 # GETX I->M misses
+   mGETXSM: 12526 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 17938 # Invalidates (from upper level)
+   INVX: 17549 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 74021355 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-3: # Filter cache stats
+   fhGETS: 118242795 # Filtered GETS hits
+   fhGETX: 35606217 # Filtered GETX hits
+   hGETS: 8051913 # GETS hits
+   hGETX: 3760281 # GETX hits
+   mGETS: 6082440 # GETS misses
+   mGETXIM: 421884 # GETX I->M misses
+   mGETXSM: 10419 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 19657 # Invalidates (from upper level)
+   INVX: 14341 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 89006348 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-4: # Filter cache stats
+   fhGETS: 103018552 # Filtered GETS hits
+   fhGETX: 30836244 # Filtered GETX hits
+   hGETS: 5491388 # GETS hits
+   hGETX: 1654541 # GETX hits
+   mGETS: 5866541 # GETS misses
+   mGETXIM: 251011 # GETX I->M misses
+   mGETXSM: 10573 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 19998 # Invalidates (from upper level)
+   INVX: 15295 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 71062960 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-5: # Filter cache stats
+   fhGETS: 111055125 # Filtered GETS hits
+   fhGETX: 34050080 # Filtered GETX hits
+   hGETS: 5944308 # GETS hits
+   hGETX: 1788144 # GETX hits
+   mGETS: 5966581 # GETS misses
+   mGETXIM: 330026 # GETX I->M misses
+   mGETXSM: 10285 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 19010 # Invalidates (from upper level)
+   INVX: 14305 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 79174567 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-6: # Filter cache stats
+   fhGETS: 105620564 # Filtered GETS hits
+   fhGETX: 31918226 # Filtered GETX hits
+   hGETS: 5694714 # GETS hits
+   hGETX: 1760544 # GETX hits
+   mGETS: 5856515 # GETS misses
+   mGETXIM: 277888 # GETX I->M misses
+   mGETXSM: 9644 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 17856 # Invalidates (from upper level)
+   INVX: 15228 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 73647663 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l1d-7: # Filter cache stats
+   fhGETS: 103072203 # Filtered GETS hits
+   fhGETX: 30784675 # Filtered GETX hits
+   hGETS: 5425037 # GETS hits
+   hGETX: 1709987 # GETX hits
+   mGETS: 5871140 # GETS misses
+   mGETXIM: 256533 # GETX I->M misses
+   mGETXSM: 11536 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 17943 # Invalidates (from upper level)
+   INVX: 18238 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 71732229 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l2: # Cache stats
+  l2-0: # Cache stats
+   hGETS: 6263205 # GETS hits
+   hGETX: 214331 # GETX hits
+   mGETS: 340950 # GETS misses
+   mGETXIM: 45893 # GETX I->M misses
+   mGETXSM: 11365 # GETX S->M misses (upgrade misses)
+   PUTS: 6491196 # Clean evictions (from lower level)
+   PUTX: 356527 # Dirty evictions (from lower level)
+   INV: 34875 # Invalidates (from upper level)
+   INVX: 28670 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 11552430 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-1: # Cache stats
+   hGETS: 6287997 # GETS hits
+   hGETX: 216242 # GETX hits
+   mGETS: 346174 # GETS misses
+   mGETXIM: 73045 # GETX I->M misses
+   mGETXSM: 13083 # GETX S->M misses (upgrade misses)
+   PUTS: 6520326 # Clean evictions (from lower level)
+   PUTX: 384951 # Dirty evictions (from lower level)
+   INV: 41172 # Invalidates (from upper level)
+   INVX: 24947 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 14246647 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-2: # Cache stats
+   hGETS: 6295692 # GETS hits
+   hGETX: 217578 # GETX hits
+   mGETS: 363500 # GETS misses
+   mGETXIM: 64597 # GETX I->M misses
+   mGETXSM: 15090 # GETX S->M misses (upgrade misses)
+   PUTS: 6546213 # Clean evictions (from lower level)
+   PUTX: 378809 # Dirty evictions (from lower level)
+   INV: 32396 # Invalidates (from upper level)
+   INVX: 28546 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 12422139 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-3: # Cache stats
+   hGETS: 6319509 # GETS hits
+   hGETX: 214524 # GETX hits
+   mGETS: 525963 # GETS misses
+   mGETXIM: 205800 # GETX I->M misses
+   mGETXSM: 11979 # GETX S->M misses (upgrade misses)
+   PUTS: 6682201 # Clean evictions (from lower level)
+   PUTX: 564514 # Dirty evictions (from lower level)
+   INV: 34110 # Invalidates (from upper level)
+   INVX: 26423 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 24318284 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-4: # Cache stats
+   hGETS: 6309349 # GETS hits
+   hGETX: 214064 # GETX hits
+   mGETS: 318798 # GETS misses
+   mGETXIM: 35179 # GETX I->M misses
+   mGETXSM: 12341 # GETX S->M misses (upgrade misses)
+   PUTS: 6513974 # Clean evictions (from lower level)
+   PUTX: 344203 # Dirty evictions (from lower level)
+   INV: 34660 # Invalidates (from upper level)
+   INVX: 27164 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 10096134 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-5: # Cache stats
+   hGETS: 6308568 # GETS hits
+   hGETX: 216929 # GETX hits
+   mGETS: 413897 # GETS misses
+   mGETXIM: 111408 # GETX I->M misses
+   mGETXSM: 11974 # GETX S->M misses (upgrade misses)
+   PUTS: 6605245 # Clean evictions (from lower level)
+   PUTX: 427252 # Dirty evictions (from lower level)
+   INV: 33238 # Invalidates (from upper level)
+   INVX: 25749 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 16472727 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-6: # Cache stats
+   hGETS: 6250396 # GETS hits
+   hGETX: 212636 # GETX hits
+   mGETS: 359201 # GETS misses
+   mGETXIM: 63607 # GETX I->M misses
+   mGETXSM: 11289 # GETX S->M misses (upgrade misses)
+   PUTS: 6494271 # Clean evictions (from lower level)
+   PUTX: 374375 # Dirty evictions (from lower level)
+   INV: 36511 # Invalidates (from upper level)
+   INVX: 25126 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 12564049 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l2-7: # Cache stats
+   hGETS: 6311706 # GETS hits
+   hGETX: 215957 # GETX hits
+   mGETS: 321799 # GETS misses
+   mGETXIM: 38969 # GETX I->M misses
+   mGETXSM: 13143 # GETX S->M misses (upgrade misses)
+   PUTS: 6523049 # Clean evictions (from lower level)
+   PUTX: 348062 # Dirty evictions (from lower level)
+   INV: 33485 # Invalidates (from upper level)
+   INVX: 29454 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 10647795 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l3: # Cache stats
+  l3-0b0: # Cache stats
+   hGETS: 316546 # GETS hits
+   hGETX: 69837 # GETX hits
+   mGETS: 9399 # GETS misses
+   mGETXIM: 15750 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 281868 # Clean evictions (from lower level)
+   PUTX: 93987 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2263410 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b1: # Cache stats
+   hGETS: 387011 # GETS hits
+   hGETX: 80010 # GETX hits
+   mGETS: 9342 # GETS misses
+   mGETXIM: 15820 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 342081 # Clean evictions (from lower level)
+   PUTX: 93967 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2264580 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b2: # Cache stats
+   hGETS: 354161 # GETS hits
+   hGETX: 77250 # GETX hits
+   mGETS: 9410 # GETS misses
+   mGETXIM: 15742 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 312441 # Clean evictions (from lower level)
+   PUTX: 95151 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2263680 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b3: # Cache stats
+   hGETS: 366744 # GETS hits
+   hGETX: 71558 # GETX hits
+   mGETS: 9370 # GETS misses
+   mGETXIM: 15781 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 334788 # Clean evictions (from lower level)
+   PUTX: 94688 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2263590 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b4: # Cache stats
+   hGETS: 391607 # GETS hits
+   hGETX: 89269 # GETX hits
+   mGETS: 9411 # GETS misses
+   mGETXIM: 15762 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 299965 # Clean evictions (from lower level)
+   PUTX: 94365 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2265570 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b5: # Cache stats
+   hGETS: 359867 # GETS hits
+   hGETX: 76515 # GETX hits
+   mGETS: 9376 # GETS misses
+   mGETXIM: 15798 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 323431 # Clean evictions (from lower level)
+   PUTX: 93577 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2265660 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b6: # Cache stats
+   hGETS: 329416 # GETS hits
+   hGETX: 71584 # GETX hits
+   mGETS: 9414 # GETS misses
+   mGETXIM: 15760 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 298364 # Clean evictions (from lower level)
+   PUTX: 93504 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2265660 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+  l3-0b7: # Cache stats
+   hGETS: 409810 # GETS hits
+   hGETX: 76551 # GETX hits
+   mGETS: 9398 # GETS misses
+   mGETXIM: 15775 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 368959 # Clean evictions (from lower level)
+   PUTX: 94818 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 2265570 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ mem: # Memory controller stats
+  mem-0: # Memory controller stats
+   rd: 50331 # Read requests
+   wr: 1 # Write requests
+   rdlat: 6770257 # Total latency experienced by read requests
+   wrlat: 131 # Total latency experienced by write requests
+   rdhits: 283 # Read row hits
+   wrhits: 0 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 21
+    12: 34
+    13: 47815
+    14: 1487
+    15: 107
+    16: 40
+    17: 41
+    18: 45
+    19: 43
+    20: 37
+    21: 43
+    22: 16
+    23: 16
+    24: 22
+    25: 26
+    26: 19
+    27: 26
+    28: 24
+    29: 40
+    30: 53
+    31: 19
+    32: 45
+    33: 29
+    34: 39
+    35: 41
+    36: 26
+    37: 25
+    38: 39
+    39: 29
+    40: 18
+    41: 26
+    42: 27
+    43: 7
+    44: 1
+    45: 3
+    46: 0
+    47: 1
+    48: 1
+    49: 0
+    50: 0
+    51: 0
+    52: 0
+    53: 0
+    54: 0
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-1: # Memory controller stats
+   rd: 50323 # Read requests
+   wr: 1 # Write requests
+   rdlat: 6773773 # Total latency experienced by read requests
+   wrlat: 133 # Total latency experienced by write requests
+   rdhits: 295 # Read row hits
+   wrhits: 0 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 24
+    12: 37
+    13: 48108
+    14: 1186
+    15: 100
+    16: 45
+    17: 28
+    18: 37
+    19: 33
+    20: 35
+    21: 37
+    22: 20
+    23: 19
+    24: 20
+    25: 39
+    26: 26
+    27: 14
+    28: 30
+    29: 34
+    30: 46
+    31: 47
+    32: 34
+    33: 28
+    34: 37
+    35: 26
+    36: 27
+    37: 41
+    38: 28
+    39: 32
+    40: 24
+    41: 33
+    42: 25
+    43: 13
+    44: 2
+    45: 1
+    46: 5
+    47: 0
+    48: 0
+    49: 1
+    50: 0
+    51: 1
+    52: 0
+    53: 0
+    54: 0
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-2: # Memory controller stats
+   rd: 50317 # Read requests
+   wr: 0 # Write requests
+   rdlat: 6773162 # Total latency experienced by read requests
+   wrlat: 0 # Total latency experienced by write requests
+   rdhits: 311 # Read row hits
+   wrhits: 0 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 36
+    12: 31
+    13: 47853
+    14: 1397
+    15: 105
+    16: 52
+    17: 56
+    18: 45
+    19: 36
+    20: 37
+    21: 40
+    22: 23
+    23: 15
+    24: 22
+    25: 28
+    26: 14
+    27: 18
+    28: 32
+    29: 27
+    30: 52
+    31: 27
+    32: 39
+    33: 32
+    34: 24
+    35: 32
+    36: 30
+    37: 32
+    38: 32
+    39: 26
+    40: 27
+    41: 39
+    42: 36
+    43: 14
+    44: 4
+    45: 2
+    46: 1
+    47: 1
+    48: 0
+    49: 0
+    50: 0
+    51: 0
+    52: 0
+    53: 0
+    54: 0
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-3: # Memory controller stats
+   rd: 50337 # Read requests
+   wr: 1 # Write requests
+   rdlat: 6770058 # Total latency experienced by read requests
+   wrlat: 147 # Total latency experienced by write requests
+   rdhits: 267 # Read row hits
+   wrhits: 0 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 21
+    12: 26
+    13: 48050
+    14: 1302
+    15: 104
+    16: 42
+    17: 43
+    18: 33
+    19: 39
+    20: 33
+    21: 37
+    22: 14
+    23: 22
+    24: 24
+    25: 28
+    26: 18
+    27: 29
+    28: 18
+    29: 22
+    30: 42
+    31: 46
+    32: 32
+    33: 30
+    34: 30
+    35: 24
+    36: 29
+    37: 39
+    38: 30
+    39: 28
+    40: 29
+    41: 34
+    42: 21
+    43: 8
+    44: 1
+    45: 2
+    46: 3
+    47: 3
+    48: 1
+    49: 0
+    50: 0
+    51: 0
+    52: 0
+    53: 0
+    54: 0
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+ sched: # Scheduler stats
+  thCr: 10 # Threads created
+  thFn: 1 # Threads finished
+  schedEvs: 405 # Schedule events
+  waitEvs: 54 # Wait events
+  handoffEvs: 0 # Handoff events
+  sleepEvs: 0 # Sleep events
+  idlePhases: 0 # Phases with no thread active
+  idlePeriods: 0 # Periods with no thread active
+  occHist: # Occupancy histogram
+   0: 0
+   1: 1
+   2: 136
+   3: 0
+   4: 0
+   5: 0
+   6: 0
+   7: 0
+   8: 46297
+  rqSzHist: # Run queue size histogram
+   0: 41321
+   1: 5113
+   2: 0
+   3: 0
+   4: 0
+   5: 0
+   6: 0
+   7: 0
+   8: 0
+   9: 0
+   10: 0
+   11: 0
+   12: 0
+   13: 0
+   14: 0
+   15: 0
+   16: 0
+ procCycles: # Per-process unhalted core cycles
+  0: 3023227361
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+ procInstrs: # Per-process instructions
+  0: 5000134880
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+ heartbeats: # Per-process heartbeats
+  0: 0
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+===

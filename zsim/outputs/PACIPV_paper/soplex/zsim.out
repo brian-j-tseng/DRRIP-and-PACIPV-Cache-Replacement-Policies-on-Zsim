@@ -1,0 +1,742 @@
+# zsim stats
+===
+root: # Stats
+ contention: # Contention simulation stats
+  domain-0: # Domain stats
+   time: 1895516123 # Weave simulation time
+ time: # Simulator time breakdown
+  init: 2084501554479
+  bound: 16996621088
+  weave: 2155081991
+  ff: 0
+ trigger: 20000 # Reason for this stats dump
+ phase: 20478 # Simulated phases
+ westmere: # Core stats
+  westmere-0: # Core stats
+   cycles: 204782369 # Simulated unhalted cycles
+   cCycles: 35219815 # Cycles due to contention stalls
+   instrs: 100000835 # Simulated instructions
+   uops: 108925018 # Retired micro-ops
+   bbls: 19799640 # Basic blocks
+   approxInstrs: 1669891 # Instrs with approx uop decoding
+   mispredBranches: 1185931 # Mispredicted branches
+   condBranches: 18647581 # conditional branches
+ l1i: # Cache stats
+  l1i-0: # Filter cache stats
+   fhGETS: 25939737 # Filtered GETS hits
+   fhGETX: 0 # Filtered GETX hits
+   hGETS: 188195 # GETS hits
+   hGETX: 0 # GETX hits
+   mGETS: 6811 # GETS misses
+   mGETXIM: 0 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 6681 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 844246 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l1d: # Cache stats
+  l1d-0: # Filter cache stats
+   fhGETS: 22490044 # Filtered GETS hits
+   fhGETX: 4140961 # Filtered GETX hits
+   hGETS: 2413342 # GETS hits
+   hGETX: 2596764 # GETX hits
+   mGETS: 3405541 # GETS misses
+   mGETXIM: 692568 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 0 # Clean evictions (from lower level)
+   PUTX: 0 # Dirty evictions (from lower level)
+   INV: 47197 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 258826600 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l2: # Cache stats
+  l2-0: # Cache stats
+   hGETS: 735955 # GETS hits
+   hGETX: 101026 # GETX hits
+   mGETS: 2676397 # GETS misses
+   mGETXIM: 591542 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 2299967 # Clean evictions (from lower level)
+   PUTX: 1750477 # Dirty evictions (from lower level)
+   INV: 320783 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 218621646 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ l3: # Cache stats
+  l3-0: # Cache stats
+   hGETS: 1390737 # GETS hits
+   hGETX: 319523 # GETX hits
+   mGETS: 1285660 # GETS misses
+   mGETXIM: 272019 # GETX I->M misses
+   mGETXSM: 0 # GETX S->M misses (upgrade misses)
+   PUTS: 1755092 # Clean evictions (from lower level)
+   PUTX: 1187996 # Dirty evictions (from lower level)
+   INV: 0 # Invalidates (from upper level)
+   INVX: 0 # Downgrades (from upper level)
+   FWD: 0 # Forwards (from upper level)
+   latGETnl: 140191110 # GET request latency on next level
+   latGETnet: 0 # GET request latency on network to next level
+ mem: # Memory controller stats
+  mem-0: # Memory controller stats
+   rd: 389146 # Read requests
+   wr: 113022 # Write requests
+   rdlat: 52809557 # Total latency experienced by read requests
+   wrlat: 16926129 # Total latency experienced by write requests
+   rdhits: 7063 # Read row hits
+   wrhits: 1344 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 511
+    12: 370
+    13: 356259
+    14: 17145
+    15: 4315
+    16: 1586
+    17: 575
+    18: 370
+    19: 434
+    20: 603
+    21: 629
+    22: 408
+    23: 495
+    24: 891
+    25: 732
+    26: 156
+    27: 184
+    28: 181
+    29: 204
+    30: 201
+    31: 253
+    32: 225
+    33: 230
+    34: 238
+    35: 234
+    36: 220
+    37: 234
+    38: 188
+    39: 206
+    40: 200
+    41: 240
+    42: 217
+    43: 68
+    44: 23
+    45: 23
+    46: 33
+    47: 31
+    48: 18
+    49: 8
+    50: 3
+    51: 1
+    52: 2
+    53: 1
+    54: 1
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-1: # Memory controller stats
+   rd: 390610 # Read requests
+   wr: 113953 # Write requests
+   rdlat: 52921709 # Total latency experienced by read requests
+   wrlat: 16891479 # Total latency experienced by write requests
+   rdhits: 6755 # Read row hits
+   wrhits: 1244 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 546
+    12: 367
+    13: 359901
+    14: 16528
+    15: 3575
+    16: 1419
+    17: 574
+    18: 371
+    19: 420
+    20: 556
+    21: 504
+    22: 322
+    23: 506
+    24: 561
+    25: 471
+    26: 136
+    27: 180
+    28: 196
+    29: 218
+    30: 230
+    31: 262
+    32: 224
+    33: 228
+    34: 237
+    35: 254
+    36: 228
+    37: 251
+    38: 225
+    39: 234
+    40: 204
+    41: 217
+    42: 211
+    43: 112
+    44: 31
+    45: 21
+    46: 27
+    47: 21
+    48: 25
+    49: 6
+    50: 1
+    51: 3
+    52: 4
+    53: 0
+    54: 1
+    55: 1
+    56: 0
+    57: 0
+    58: 1
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-2: # Memory controller stats
+   rd: 388857 # Read requests
+   wr: 112257 # Write requests
+   rdlat: 52687730 # Total latency experienced by read requests
+   wrlat: 16716453 # Total latency experienced by write requests
+   rdhits: 6840 # Read row hits
+   wrhits: 1200 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 519
+    12: 372
+    13: 356540
+    14: 17358
+    15: 4065
+    16: 2084
+    17: 601
+    18: 374
+    19: 382
+    20: 398
+    21: 363
+    22: 293
+    23: 517
+    24: 737
+    25: 448
+    26: 159
+    27: 163
+    28: 161
+    29: 208
+    30: 229
+    31: 212
+    32: 222
+    33: 227
+    34: 238
+    35: 241
+    36: 249
+    37: 202
+    38: 221
+    39: 205
+    40: 228
+    41: 208
+    42: 222
+    43: 93
+    44: 26
+    45: 20
+    46: 23
+    47: 18
+    48: 20
+    49: 3
+    50: 2
+    51: 2
+    52: 2
+    53: 1
+    54: 0
+    55: 0
+    56: 1
+    57: 0
+    58: 0
+    59: 0
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+  mem-3: # Memory controller stats
+   rd: 389046 # Read requests
+   wr: 111925 # Write requests
+   rdlat: 52665942 # Total latency experienced by read requests
+   wrlat: 16761394 # Total latency experienced by write requests
+   rdhits: 7002 # Read row hits
+   wrhits: 1350 # Write row hits
+   mlh: # latency histogram for memory requests
+    0: 0
+    1: 0
+    2: 0
+    3: 0
+    4: 0
+    5: 0
+    6: 0
+    7: 0
+    8: 0
+    9: 0
+    10: 0
+    11: 510
+    12: 391
+    13: 358784
+    14: 16404
+    15: 3414
+    16: 1507
+    17: 691
+    18: 347
+    19: 422
+    20: 462
+    21: 371
+    22: 336
+    23: 420
+    24: 739
+    25: 420
+    26: 150
+    27: 162
+    28: 190
+    29: 195
+    30: 245
+    31: 221
+    32: 232
+    33: 234
+    34: 230
+    35: 304
+    36: 231
+    37: 214
+    38: 206
+    39: 194
+    40: 204
+    41: 193
+    42: 199
+    43: 96
+    44: 25
+    45: 21
+    46: 25
+    47: 24
+    48: 20
+    49: 4
+    50: 1
+    51: 2
+    52: 2
+    53: 3
+    54: 0
+    55: 0
+    56: 0
+    57: 0
+    58: 0
+    59: 1
+    60: 0
+    61: 0
+    62: 0
+    63: 0
+    64: 0
+    65: 0
+    66: 0
+    67: 0
+    68: 0
+    69: 0
+    70: 0
+    71: 0
+    72: 0
+    73: 0
+    74: 0
+    75: 0
+    76: 0
+    77: 0
+    78: 0
+    79: 0
+    80: 0
+    81: 0
+    82: 0
+    83: 0
+    84: 0
+    85: 0
+    86: 0
+    87: 0
+    88: 0
+    89: 0
+    90: 0
+    91: 0
+    92: 0
+    93: 0
+    94: 0
+    95: 0
+    96: 0
+    97: 0
+    98: 0
+    99: 0
+ sched: # Scheduler stats
+  thCr: 1 # Threads created
+  thFn: 1 # Threads finished
+  schedEvs: 1 # Schedule events
+  waitEvs: 0 # Wait events
+  handoffEvs: 0 # Handoff events
+  sleepEvs: 0 # Sleep events
+  idlePhases: 0 # Phases with no thread active
+  idlePeriods: 0 # Periods with no thread active
+  occHist: # Occupancy histogram
+   0: 0
+   1: 20478
+  rqSzHist: # Run queue size histogram
+   0: 20478
+   1: 0
+   2: 0
+   3: 0
+   4: 0
+   5: 0
+   6: 0
+   7: 0
+   8: 0
+   9: 0
+   10: 0
+   11: 0
+   12: 0
+   13: 0
+   14: 0
+   15: 0
+   16: 0
+ procCycles: # Per-process unhalted core cycles
+  0: 204782369
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+ procInstrs: # Per-process instructions
+  0: 100000835
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+ heartbeats: # Per-process heartbeats
+  0: 0
+  1: 0
+  2: 0
+  3: 0
+  4: 0
+  5: 0
+  6: 0
+  7: 0
+  8: 0
+  9: 0
+  10: 0
+  11: 0
+  12: 0
+  13: 0
+  14: 0
+  15: 0
+  16: 0
+  17: 0
+  18: 0
+  19: 0
+  20: 0
+  21: 0
+  22: 0
+  23: 0
+  24: 0
+  25: 0
+  26: 0
+  27: 0
+  28: 0
+  29: 0
+  30: 0
+  31: 0
+  32: 0
+  33: 0
+  34: 0
+  35: 0
+  36: 0
+  37: 0
+  38: 0
+  39: 0
+  40: 0
+  41: 0
+  42: 0
+  43: 0
+  44: 0
+  45: 0
+  46: 0
+  47: 0
+  48: 0
+  49: 0
+  50: 0
+  51: 0
+  52: 0
+  53: 0
+  54: 0
+  55: 0
+  56: 0
+  57: 0
+  58: 0
+  59: 0
+  60: 0
+  61: 0
+  62: 0
+  63: 0
+===
